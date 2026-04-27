@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attwell 100 | Personal Recruitment Agency</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Attwell 1000</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#upload">Upload CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Connecting Talent with Opportunity</h1>
+      <p>
+        We help job seekers find the right opportunities and assist businesses in
+        finding the best candidates for their teams.
+      </p>
+      <a href="#upload" class="btn">Upload Your CV</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>
+        At Elite Recruit, we are passionate about matching skilled individuals
+        with the right career opportunities. Our mission is to provide
+        professional, personal, and reliable recruitment services to both job
+        seekers and employers.
+      </p>
+      <p>
+        We believe every person has unique value, and every company deserves
+        the right talent. Whether you are looking for your next job or the
+        perfect employee, we are here to make the process simple and effective.
+      </p>
+    </div>
+  </section>
+
+  <section id="services" class="section light-bg">
+    <div class="container">
+      <h3>Our Services</h3>
+      <div class="services-grid">
+        <div class="service-card">
+          <h4>Candidate Placement</h4>
+          <p>We help job seekers connect with employers looking for their skills and experience.</p>
+        </div>
+        <div class="service-card">
+          <h4>CV Screening</h4>
+          <p>We review and organize applications to ensure the right people are matched to the right roles.</p>
+        </div>
+        <div class="service-card">
+          <h4>Employer Recruitment</h4>
+          <p>We support businesses by sourcing suitable candidates for available positions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="upload" class="section">
+    <div class="container">
+      <h2>Upload Your CV</h2>
+      <form id="cvForm" class="cv-form" enctype="multipart/form-data">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            placeholder="Enter your full name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter your phone number"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="position">Position Applying For</label>
+          <input
+            type="text"
+            id="position"
+            name="position"
+            placeholder="Enter the job title"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="cvFile">Upload CV</label>
+          <input
+            type="file"
+            id="cvFile"
+            name="cvFile"
+            accept=".pdf,.doc,.docx"
+            required
+          />
+          <small>Accepted formats: PDF, DOC, DOCX</small>
+        </div>
+
+        <button type="submit" class="btn">Submit CV</button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="section light-bg">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Email: info@attwell1000.co.za</p>
+      <p>Phone: +27 83 616 7927</p>
+      <p>Location: South Africa</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Attwell 1000. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
